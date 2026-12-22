@@ -5,7 +5,7 @@ import math
 class InputEmbeddings(nn.Module):
 
     def __init__(self, d_model: int, vocab_size: int):
-        super.__init__()
+        super().__init__()
         self.d_model = d_model
         self.vocab_size = vocab_size
         self.embedding = nn.Embedding(vocab_size, d_model)
@@ -43,7 +43,7 @@ class PositionalEncoding(nn.Module):
 class LayerNormalization(nn.Module):
 
     def __init__(self, eps: float = 10**-6) -> None:
-        super.__init__()
+        super().__init__()
         self.eps = eps
         self.alpha = nn.Parameter(torch.ones(1)) # Multiplied
         self.bias = nn.Parameter(torch.zeros(1)) # Added
